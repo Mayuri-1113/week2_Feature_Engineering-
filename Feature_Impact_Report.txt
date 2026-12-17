@@ -1,0 +1,26 @@
+WEEK 2: FEATURE ENGINEERING
+
+Project: Titanic Dataset
+
+Objective:
+To create new features from the existing Titanic dataset and analyze their impact on passenger survival.
+
+New Features Created:
+
+1. FamilySize – Total family members travelling together.
+2. IsAlone – Identifies passengers travelling alone.
+3. Title – Extracts passenger titles such as Mr, Mrs and Miss.
+4. AgeGroup – Groups passengers according to their age.
+5. FarePerPerson – Calculates fare per family member.
+
+Impact Analysis:
+
+- FamilySize helps understand the relationship between family size and survival.
+- IsAlone helps compare passengers travelling alone with those travelling with family.
+- Title helps analyze survival differences between passenger titles.
+- AgeGroup helps compare survival across age categories.
+- FarePerPerson helps understand fare distribution per family member.
+
+Conclusion:
+
+Five new features were successfully created using Python and Pandas. These features help explore additional patterns in the Titanic dataset and support further data analysis.
